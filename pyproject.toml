@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "telegram-logger"
+version = "0.1.0"
+description = "Loguru sink for sending logs to Telegram"
+authors = [{ name = "Ntungufhadzeni Mbudzeni", email = "ntungufhadzeni@codecrafters.co.za"}]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "loguru>=0.7.3",
+    "requests>=2.32.5",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.1",
+]
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/telegram_logger"]
