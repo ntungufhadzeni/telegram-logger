@@ -24,7 +24,7 @@ pip install git+https://github.com/ntungufhadzeni/telegram-logger.git
 
 Alternatively, if you are using `uv`:
 ```bash
-uv add git+https://github.com/yourusername/telegram-logger.git
+uv add git+https://github.com/ntungufhadzeni/telegram-logger.git
 ```
 
 
